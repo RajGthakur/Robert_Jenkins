@@ -1,0 +1,49 @@
+/* Design tokens derived from CONTENT_AND_DESIGN_SPEC.txt and PNG references */
+:root {
+  /* Color palette */
+  --color-canvas: #F5F3EA;
+  --color-surface: #FFFFFF;
+  --color-accent-soft: #DDEDE3;
+  --color-primary: #216B55;
+  --color-primary-hover: #195442;
+  --color-text-primary: #17332F;
+  --color-text-secondary: #53665F;
+  --color-highlight: #E8B76A;
+  --color-border: rgba(23, 51, 47, 0.14);
+  --color-error: #B3261E;
+  --color-error-bg: #FDF3F2;
+  --color-success: #195442;
+  --color-success-bg: #E6F4EC;
+  --color-focus-ring: #17332F;
+
+  /* Typography */
+  --font-sans: Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-hero-mobile: 2.25rem;
+  --text-hero-desktop: 3.25rem;
+
+  /* Spacing (8px base unit) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 2.5rem;
+  --space-6: 3rem;
+
+  /* Layout */
+  --container-max: 1200px;
+  --gutter-mobile: 1.25rem;
+
+  /* Radii & Shadows */
+  --radius-sm: 0.625rem;
+  --radius-md: 0.875rem;
+  --shadow-card: 0 1px 3px rgba(23, 51, 47, 0.04);
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+}

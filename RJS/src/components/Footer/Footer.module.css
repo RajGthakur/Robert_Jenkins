@@ -1,0 +1,10 @@
+/* Mobile-first styles for site Footer */
+.footer {
+  padding-block: var(--space-3) var(--space-5);
+}
+
+.text {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}

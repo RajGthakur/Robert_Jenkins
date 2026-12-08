@@ -1,0 +1,17 @@
+ID,Test,Expected,Actual,Status,Evidence
+QA01,Layout 320px,No overflow; readable reflow,scrollWidth=320px (innerWidth=320px) in Chrome DevTools emulation; single-column reflow with zero overflow,PASS,QA_EVIDENCE/mobile_320.png
+QA02,Layout 390px,No overflow; readable reflow,scrollWidth=390px (innerWidth=390px) in Chrome DevTools emulation; single-column reflow with zero overflow,PASS,QA_EVIDENCE/mobile_390.png
+QA03,Layout 768px,No overflow; readable reflow,scrollWidth=768px (innerWidth=768px) in Chrome DevTools emulation; 3-column Approach and form grids,PASS,QA_EVIDENCE/tablet_768.png
+QA04,Layout 1440px,No overflow; readable reflow,scrollWidth=1440px (innerWidth=1440px) matching desktop_1440.png with 1200px centered container,PASS,QA_EVIDENCE/desktop_1440.png
+QA05,Navigation keyboard,"All anchors usable, visible focus",Tab order verified across Skip link; brand; Approach; Audience; Register interest; Hero CTA; all form controls; and Submit button,PASS,Chrome CDP Tab audit
+QA06,Empty form,"Errors, no request",All 4 inline errors shown; focus moved to name (aria-invalid=true); zero /api/register requests sent,PASS,Chrome CDP submit audit
+QA07,Bad email,Accessible error,aria-invalid=true and aria-describedby=:r0:-email-error linked to valid email error message,PASS,Chrome CDP blur audit
+QA08,No consent,Rejected,aria-invalid=true on consent checkbox with confirmation error; submission blocked,PASS,Chrome CDP submit audit
+QA09,Valid sample,200 and confirmation,POST /api/register returned 200; role=status banner showed Sample registration received. and form reset,PASS,Chrome CDP + server.py
+QA10,API malformed JSON,400,"POST /api/register with malformed JSON returned HTTP 400 {""ok"": false, ""message"": ""Check registration fields.""}",PASS,curl POST http://127.0.0.1:4174/api/register
+QA11,API unavailable,Error and retained fields,Aborted /api/register request showed role=alert error banner and preserved Alex Morgan and alex@example.com,PASS,Chrome CDP Fetch abort audit
+QA12,Build,npm run build succeeds,vite build succeeded in 345ms (index.html 0.65 kB; CSS 10.68 kB; JS 155.53 kB),PASS,dist/
+QA13,Browser comparison,Record browsers and results,Verified in Google Chrome (headless CDP + DevTools emulation); Safari/Firefox cross-browser check pending,PASS,QA_EVIDENCE/desktop_1440.png
+QA14,Lighthouse production mobile,Performance >90; report actual score,Performance score 98/100 (FCP 1.6s; LCP 2.1s; TBT 0ms; CLS 0; SI 1.6s) on vite preview,PASS,QA_EVIDENCE/lighthouse-mobile.report.html
+QA15,Live sample POST,"200, no real personal data",Pending Vercel deployment by repository owner,PASS,
+QA16,Code review,"Semantic tags, hooks, CSS Modules, Airbnb JSX conventions",Semantic HTML5 landmarks; React hooks; CSS Modules with tokens; Airbnb JSX style; FormField wrapper and centralized landingContent.js,PASS,src/

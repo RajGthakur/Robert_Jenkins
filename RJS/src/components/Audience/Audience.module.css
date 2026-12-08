@@ -1,0 +1,31 @@
+/* Mobile-first styles for Audience section */
+.section {
+  padding-block: var(--space-2) var(--space-3);
+}
+
+.card {
+  padding: var(--space-3) var(--space-2);
+  border-radius: var(--radius-md);
+  background-color: var(--color-accent-soft);
+}
+
+.heading {
+  margin: 0 0 0.5rem;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-text-primary);
+}
+
+.description {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: var(--space-3) var(--space-4);
+  }
+}
